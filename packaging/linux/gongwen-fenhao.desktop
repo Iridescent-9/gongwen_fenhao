@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=公文份号工具
+Name[zh_CN]=公文份号工具
+Comment=公文批量加份号工具
+Comment[zh_CN]=为公文PDF批量添加份号
+Exec=/opt/apps/gongwen-fenhao/gongwen-fenhao
+Icon=gongwen-fenhao
+Terminal=false
+Categories=Office;Utility;

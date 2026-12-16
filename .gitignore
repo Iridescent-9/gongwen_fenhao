@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / 构建产物
+build/
+dist/
+*.spec
+
+# Debian 构建产物
+deb_build/
+*.deb
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+release/*
