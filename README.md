@@ -103,7 +103,6 @@ python src/main.py
 ### 准备环境
 
 ```bash
-cd fenhao
 conda activate fenhao
 pip install pymupdf PyQt6 fonttools pyinstaller
 ```
@@ -302,7 +301,7 @@ sudo dpkg -i release/gongwen-fenhao_1.0.1_arm64.deb
 界面右上角 **⚙ 设置按钮** 可调整：
 
 - **背景图片**：选择 `.png / .jpg / .jpeg / .bmp`
-- **卡片透明度**：30%～100%
+- **卡片不透明度**：30%～100%
 
 固定参数在 `src/config.py` 中修改：
 

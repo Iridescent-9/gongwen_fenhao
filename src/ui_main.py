@@ -399,7 +399,7 @@ class FenhaoApp(QMainWindow):
         btn_choose = QPushButton("选择…")
         layout.addWidget(btn_choose, 0, 2)
 
-        layout.addWidget(QLabel("卡片透明度："), 1, 0)
+        layout.addWidget(QLabel("卡片不透明度："), 1, 0)
         slider = QSlider(Qt.Orientation.Horizontal)
         slider.setRange(30, 100)
         slider.setValue(int(self.card_opacity * 100))
